@@ -125,3 +125,4 @@ python mnist_fcnn.py
 
 Feel free to submit issues or pull requests!
 "# handwritten-digit-recognition-numpy" 
+"# handwritten-digit-recognition-numpy" 
